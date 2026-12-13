@@ -1,11 +1,13 @@
 # Reference-led sailor character realism
 
-Status: active
+Status: cancelled
 Owner: root (integration, acceptance and delivery)
 Created: 2026-09-05
-Updated: 2026-11-08
+Updated: 2026-12-12
 
-Current status: round 3 is closed at its ten-attempt authorization limit. Accepted relaxed brows are merged and pushed as 91d2132 and delivered in both dressed and refined unclothed versions. Candidate 30 failed after 2,350 hair paths; no new hair is accepted. All accepted-runtime gates pass without exception. The broader face/hair goal remains open, with no further trial authorized in this round.
+The owner retired this character in favor of a new model built from scratch. The old source, tools and build instructions remain available in Git at `8742f40968cd9824a5ef8d265a409bbca492d223`. The reviews below are historical.
+
+Previous status: round 3 is closed at its ten-attempt authorization limit. Accepted relaxed brows are merged and pushed as 91d2132 and delivered in both dressed and refined unclothed versions. Candidate 30 failed after 2,350 hair paths; no new hair is accepted. All accepted-runtime gates pass without exception. The broader face/hair goal remains open, with no further trial authorized in this round.
 
 ## Problem and outcome
 
