@@ -1,4 +1,4 @@
-# Sunny, a waving flower courier
+# Original full-body university student
 
 Status: active
 Owner: Codex
@@ -7,28 +7,30 @@ Updated: 2026-12-12
 
 ## Problem and outcome
 
-Install Blender if absent on this Mac and deliver a cute, original girl as an editable 3D model with rendered previews.
+Install Blender if absent and create an original, realistic full-body 3D model of a 21-year-old Japanese university student. The owner wants to iterate on the reference before modeling begins.
 
 ## Scope
 
-Make a self-contained, statically posed character in a new scene. Remove the previous girl scenes and dedicated scripts as requested. Preserve the donut, shared tooling, Git history and permanent review records. Keep Blender files and renders local under outputs.
+Retire the old sailor models and their dedicated tools. Keep the donut, shared tooling, Git history and permanent reviews intact. The new model will use fresh source and an approved reference. Keep images and generated Blender files local.
 
 ## Approach
 
-Use Blender Python for shaped meshes, curves and procedural materials. Group the character separately from her studio. Render with Cycles and inspect the saved scene from several angles.
+Store the full-length photo references in ignored `outputs/akari/references/`. The third look uses a brighter expression, a burgundy knit, checked mini, shoulder bag, bare legs and boots. Confirm the preferred design before starting the Blender mesh.
 
 ## Acceptance criteria
 
-- Blender runs locally. A fresh Blender process can reopen the saved model with the character, materials and cameras intact.
-- Inspect the face, outfit and silhouette in the full-body, portrait, rear and oblique views.
-- Check scene source syntax, existing donut MCP renders, fleet gates and independent review.
+- Blender runs locally. Removing the previous character leaves the unrelated scene and shared tools intact.
+- The owner approves the full-body reference before modeling.
+- Reopen the resulting editable Blender scene and inspect the likeness, clothes and silhouette in full-length, portrait, rear and oblique views.
 
 ## Implementation steps
 
-- Check the installation, set up the local Blender environment and test the existing MCP build.
-- Model the character and stage, render, adjust and verify the saved file.
-- Document rebuilding, review the source and deliver the verified result.
+- Install Blender and verify the existing official Blender Lab MCP build.
+- Remove the previous models, generate design options and agree on the reference.
+- Build and inspect the approved model, document rebuilding and verify delivery.
 
 ## Outcome
 
-Blender 5.3.1 is installed and detects the Apple M5 GPU. Character construction is in progress.
+Blender 5.3.1 is installed with Metal available. The old character was retired at `09f045a500be042901b410067b76fd235d438295`. The 37 character scripts are gone. The five retained source and tool files match their previous Git objects, and the donut instructions are intact. All remaining Python files parsed, the work records checked and the three official MCP donut renders passed inspection. Fleet reported 579 passing tests, four skipped and one failure. Both that failure and the sync check identified only the unrelated detached voxel checkout. The owner allowed that exception. The automatic approval review blocked external reviewers before launch because repository content could leave this machine. No independent verdict was obtained.
+
+The early stylized draft was discarded. The adult references are local. The new 3D model is pending reference approval.
