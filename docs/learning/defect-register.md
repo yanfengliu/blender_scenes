@@ -109,3 +109,67 @@ The maintained saved check evaluates actual render subdivision, requires two con
 Round-3 follow-up, 2026-11-08: CHR-006 is accepted locally in both the dressed model and refined unclothed copy, with complete anatomy and retained material graphs preserved. CHR-004 remains open. The round used all ten authorized integrated trials; final hair candidate 30 exhausted its step budget before saving, so none of the new grooming experiments is promoted. The recorded full-population failures remain visible and no gate is waived.
 
 The final hair trial also exposes a verification-scope regression: a turn predicate intended to protect lower hair was applied globally during terminal capture, blocking a previously allowed upper-fringe path. The thirteen bounded cases did not cover this distinction. The complete run caught it, the trial is rejected, and the experimental code is not included in the accepted runtime. Review 58 preserves the exact limitation and counterevidence.
+
+## CHR-007 — Artificial hair, skin and pose in the campus portrait
+
+On 2026-12-12 the owner requested a more realistic result after reviewing the first campus model. The temple locks ended at nearly the same height above the shoulders. The reflective crown, even skin response, regular clothing folds and unsupported hand made the pose look artificial. Total strand count and the presence of a packed texture did not detect these problems.
+
+The revision keeps the old file in `outputs/akari/model/`. It varies the guide lengths and strand colors, fits the hair around each shoulder, adds local shading for the eyes and skin, shapes the cloth around the fastenings and carries the weight of the pose to the desk.
+
+Run `tools/check_campus.py` inside the reopened revision. It checks tip distribution and taper, connected material controls, both eye regions, selected mesh intersections, fingertip contact and one grounded rubber foot per desk leg. It rejected the old shoulder cut and strap intersection and the first revision's duplicated desk feet. In-memory tests also caught a lifted hand, an intersecting hem and disconnected facial gloss.
+
+Judge realism by comparing all five native renders at full size with the previous model and the supplied photograph. The checks cover the named physical and shading defects. Likeness, the smoothness of the skin and fingers, the fall of the hair and the inferred profile still need visual judgment. Owner acceptance is open.
+
+## CHR-008 — Twisted stance in the campus pose
+
+The owner reported twisted legs on 2026-12-12. The previous rear shin moved more than 8 cm sideways between the knee and ankle. The foot had an independent heading. The revision in `outputs/akari/pose/` defines both legs with the same lateral and forward axes as their respective boots, including the kneecap relief and the bend of the shin.
+
+Run `tools/check_campus.py` in the reopened file. It checks the actual horizontal sections at the ankle, knee and thigh in each boot's frame, the facing direction of the kneecap, contact at both toe and heel, and intersection between legs. Confirm the silhouette from Full length, Back and Oblique. The lower body was outside the reference frame.
+
+## CHR-009 — Unnatural wrists and fingers
+
+The owner reported unnatural hands on 2026-12-12. Separate finger pieces, rigidly placed nails and a single lowest contact point could pass the earlier test. The new hand surfaces continue from each forearm through a turned wrist, thumb saddle and shared finger webs. The fingers bend independently. The nails follow the subdivided skin.
+
+The reopened file check requires a single connected surface on each arm, consistent face orientation, no isolated points or self-crossings, and ten nail plates on the corresponding fingers. The supporting index, middle and ring pads must each meet the tabletop. Inspect the new Desk hand and Relaxed hand views as well as the full pose. A first pass caught leftover vertices in the thumb opening that an edge-only check missed.
+
+## CHR-010 — Unnatural chest and knit silhouette
+
+The owner flagged the chest on 2026-12-12. The earlier front contour was too concentrated near the center and the knit turned sharply under it. The revision changes the torso sections, softens the center transition, introduces modest asymmetry with the lean and refits the lower knit, fastenings and shoulder strap.
+
+The reopened file check measures the spread and depth of the front contour at several heights, the center depth relative to adjacent skin and the cardigan depth at the top fastening. It also rejects crossed knit panels and a strap cutting through the body or sleeve. These limits apply to this specific pose. Assess the drape and inferred depth in Reference and Oblique. Owner acceptance of the three changes remains open.
+
+## CHR-011 — Knit and pleated fabric read as smooth surfaces
+
+The owner asked for more realistic cloth on 2026-12-12. The shirt now uses fine jersey with a separate ribbed neckline. The navy skirt has a diagonal serge weave across unfolded pleats. Each fabric has its own packed map for color, thread relief and roughness. The neckline, sleeves, waistband and pleated hem have modeled thread arcs, and each major panel has short fibers.
+
+The reopened file checks the active UVs, three distinct packed data maps, shader connections, opacity, nap and stitch rows. It also checks the shirt and waistband against each other, the bag against the pleats, the sleeves against the shoulders and the main panels against the fitted body. Inspect Tailoring at native resolution to judge the scale of the weave.
+
+## CHR-012 — The figure depended on the outer garments
+
+The owner asked on 2026-12-12 to inspect the chest and body independently of the clothes. The old torso stopped inside the outfit. A continuous, opaque form now runs from the neck into both upper thighs. Fitting excludes the shirt, skirt, bag and necklace while sharing the same mesh with the dressed views. The shoulder caps and limbs remain separate meshes.
+
+The reopened file checks the body for a single closed component with consistent orientation and no self-intersections. It checks the form material assignments and opacity, the named garment panels and their children, the disjoint mesh data and the visibility of each collection. The torso measurements in CHR-010 now check the jersey below the V. There are no front fastenings on this shirt.
+
+## CHR-013 — High front split and pinched inseam
+
+The owner identified an unnatural front hip contour and requested another pass on the inseam on 2026-12-12. The front of the form originally divided at the fullest part of the hip. Lowering the split alone left a sharp fold. The front now slopes back toward the legs, and rows across the inseam turn gradually into each thigh. Both hems have a rolled edge and a line of stitches.
+
+The reopened file measures front depth and taper, limits the change in adjacent vertex normals on both sides of the inseam and requires two stitched hems. Each leg must enter the form only through its corresponding lower end. A raised leg cap pierced a prototype when the diagonal folds changed. Compare the Form detail camera with the full Fitting view and inspect the silhouette from both sides.
+
+## CHR-014 — Flat lighting and uniform material response
+
+The owner requested better lighting, shadows and surface textures on 2026-12-12. Broad, nearly balanced lights weakened the shadows around the hands and boots. Color speckles dominated the skin. A tall side window now lights the face, with weaker reflected light and soft directional sun in the classroom. Skin color, surface relief and highlights vary independently. The eye surface masks the relief. Grain and finish vary across the leather, maple, knit and woven cloth.
+
+The reopened file checks the relative light levels, traces the sun through an opening and two frame bars and checks the studio background. It follows the active shader connections on the character, desk and accessories. Check Portrait for dots or waxy highlights, Desk hand for contact shadows, Full length for boot shadows and Tailoring for intact yarn detail.
+
+## CHR-015 — Rigid stance, expression and hair
+
+The owner asked for a more natural body, face and hair on 2026-12-12. The knees bent by similar amounts. The fixed mouth and eyes could not respond together. A count of hair strands said little about their distribution. Adjusting the arms also exposed unchecked contact with the torso and shirt.
+
+The reopened scene now checks the stance and bend in each boot's frame, fingertip spacing on the resting arm, and clearance around the arms. It measures movement at both mouth corners, cheeks, brows and lids. It checks the drivers that move the brows and lashes. It also measures the spread and taper of the long and short hair groups and checks that the new wisps clear the eyes. Inspect Full length, Portrait, Desk hand, Relaxed hand and Back.
+
+## CHR-016 — Pointed profile and abrupt lower contour in the side view
+
+The owner reported an artificial chest shape on 2026-12-12 and supplied the Oblique view. Front width and garment clearance passed with a steep change in the underlying surface and a narrow protrusion on the shirt. The new profile distributes the volume lower and rounds the transition to the rib cage. The jersey has an independent span and folds into the waist.
+
+The reopened check samples both sides of each surface at quarter-centimetre intervals. It tracks the foremost point in each row, measures the position and breadth of the curve and checks for a local ridge against a two-centimetre chord. The previous model, the intermediate model in the screenshot and a narrow four-millimetre ridge introduced separately on each surface all fail. Inspect the same Oblique camera and the opposite side as well as the front.
